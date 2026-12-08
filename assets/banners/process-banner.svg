@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="05 Creative Process: Discover, Strategize, Create, Optimize, Grow">
+  <rect width="1200" height="185" rx="10" fill="#080808"/>
+
+  <!-- Top Crimson Timeline Rail -->
+  <line x1="16" y1="22" x2="1184" y2="22" stroke="#8c2630" stroke-width="1.5"/>
+
+  <!-- Stage 01 -->
+  <circle cx="24" cy="22" r="5" fill="#dc2532"/>
+  <text x="16" y="54" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">01</text>
+  <text x="16" y="88" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">DISCOVER</text>
+  <text x="16" y="116" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Understand the brand,</text>
+  <text x="16" y="135" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">audience &amp; business goals.</text>
+
+  <!-- Stage 02 -->
+  <circle cx="264" cy="22" r="5" fill="#dc2532"/>
+  <text x="256" y="54" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">02</text>
+  <text x="256" y="88" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">STRATEGIZE</text>
+  <text x="256" y="116" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Develop content strategy</text>
+  <text x="256" y="135" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">&amp; creative direction.</text>
+
+  <!-- Stage 03 -->
+  <circle cx="504" cy="22" r="5" fill="#dc2532"/>
+  <text x="496" y="54" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">03</text>
+  <text x="496" y="88" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">CREATE</text>
+  <text x="496" y="116" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Design engaging visuals &amp;</text>
+  <text x="496" y="135" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">platform-specific content.</text>
+
+  <!-- Stage 04 -->
+  <circle cx="744" cy="22" r="5" fill="#dc2532"/>
+  <text x="736" y="54" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">04</text>
+  <text x="736" y="88" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">OPTIMIZE</text>
+  <text x="736" y="116" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Monitor performance &amp;</text>
+  <text x="736" y="135" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">refine content hooks.</text>
+
+  <!-- Stage 05 -->
+  <circle cx="984" cy="22" r="5" fill="#dc2532"/>
+  <text x="976" y="54" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="700">05</text>
+  <text x="976" y="88" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="19" font-weight="800">GROW</text>
+  <text x="976" y="116" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">Build visibility, engagement</text>
+  <text x="976" y="135" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="12">&amp; sustainable organic growth.</text>
+</svg>

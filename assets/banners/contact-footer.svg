@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Your Brand Deserves More — Contact Saqlain Farouk">
+  <defs>
+    <radialGradient id="footerGlow" cx="25%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#4a1017" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="1"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="220" rx="12" fill="url(#footerGlow)" stroke="#382226"/>
+  <text x="48" y="54" fill="#eeeeee" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-style="italic">Have a project in mind?</text>
+  <text x="46" y="116" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="54" font-weight="900" letter-spacing="-2.5">YOUR BRAND DESERVES <tspan fill="#dc2532">MORE.</tspan></text>
+  <text x="48" y="152" fill="#c5b5b5" font-family="'Segoe UI', Arial, sans-serif" font-size="15">Let's create something that gets noticed. Available worldwide for brand &amp; growth collaborations.</text>
+  <line x1="48" y1="178" x2="1152" y2="178" stroke="#59333b" stroke-width="1"/>
+  <text x="48" y="202" fill="#aaaaaa" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">© 2026 SAQLAIN FAROUK (SF✳). ALL RIGHTS RESERVED.</text>
+  <text x="1152" y="202" text-anchor="end" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">CRAFTED WITH PURPOSE · AVAILABLE WORLDWIDE</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" rx="12" fill="#080808"/>
+  <rect x="1" y="1" width="62" height="62" rx="11" fill="none" stroke="#2a2424" stroke-width="2"/>
+  <text x="11" y="43" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-2">SF</text>
+  <text x="41" y="29" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="800">✳</text>
+</svg>

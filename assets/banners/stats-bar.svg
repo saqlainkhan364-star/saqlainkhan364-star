@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 128" width="1200" height="128" role="img" aria-label="Portfolio Statistics: 5+ Years, 7K+ Followers, 2.5M+ Reach, 7 Brand Projects">
+  <rect width="1200" height="128" fill="#090909"/>
+  <line x1="0" y1="1" x2="1200" y2="1" stroke="#675154" stroke-width="1.5"/>
+  <line x1="0" y1="127" x2="1200" y2="127" stroke="#675154" stroke-width="1.5"/>
+
+  <line x1="300" y1="14" x2="300" y2="114" stroke="#443438" stroke-width="1"/>
+  <line x1="600" y1="14" x2="600" y2="114" stroke="#443438" stroke-width="1"/>
+  <line x1="900" y1="14" x2="900" y2="114" stroke="#443438" stroke-width="1"/>
+
+  <text x="32" y="64" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5">5+</text>
+  <text x="32" y="92" fill="#aaaaaa" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.3">YEARS EXPERIENCE</text>
+
+  <text x="332" y="64" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5">7K+</text>
+  <text x="332" y="92" fill="#aaaaaa" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.3">FOLLOWERS ON FEATURED ACCOUNT</text>
+
+  <text x="632" y="64" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5">2.5M+</text>
+  <text x="632" y="92" fill="#aaaaaa" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.3">FEATURED ACCOUNT REACH</text>
+
+  <text x="932" y="64" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5">7</text>
+  <text x="932" y="92" fill="#aaaaaa" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.3">FEATURED BRAND PROJECTS</text>
+</svg>

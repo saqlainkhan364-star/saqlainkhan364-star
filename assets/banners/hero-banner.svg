@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="Saqlain Farouk — Digital Marketing, Creative Strategy &amp; Brand Growth">
+  <defs>
+    <radialGradient id="crimsonGlow" cx="68%" cy="42%" r="48%">
+      <stop offset="0%" stop-color="#6e101a" stop-opacity="0.72"/>
+      <stop offset="55%" stop-color="#35080d" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orbGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#dc2532" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="gridPattern" width="80" height="80" patternUnits="userSpaceOnUse">
+      <path d="M 80 0 L 0 0 0 80" fill="none" stroke="#ffffff" stroke-opacity="0.05" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Obsidian Canvas -->
+  <rect width="1200" height="460" rx="12" fill="#080808"/>
+  <rect width="1200" height="460" rx="12" fill="url(#gridPattern)"/>
+  <rect width="1200" height="460" rx="12" fill="url(#crimsonGlow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="459" rx="12" fill="none" stroke="#2a2424" stroke-width="1"/>
+  <rect x="0" y="0" width="1200" height="3" fill="#dc2532"/>
+
+  <!-- Top Navigation Header Bar -->
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#2a2424" stroke-width="1"/>
+  <text x="48" y="43" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="27" font-weight="800" letter-spacing="-2.5">SF</text>
+  <text x="80" y="34" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="18" font-weight="700">✳</text>
+
+  <text x="148" y="39" fill="#bbbbbb" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.8">DIGITAL MARKETING / CREATIVE STRATEGY</text>
+  <text x="530" y="39" fill="#888888" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="600" letter-spacing="1.5">BASED IN INDIA · WORKING WORLDWIDE</text>
+
+  <!-- Availability Pill -->
+  <rect x="920" y="19" width="234" height="28" rx="14" fill="#130b0c" stroke="#4f2228" stroke-width="1"/>
+  <circle cx="940" cy="33" r="4" fill="#dc2532">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="952" y="37" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">AVAILABLE FOR FREELANCE ✳</text>
+
+  <!-- Giant Translucent Crimson Backdrop -->
+  <text x="32" y="258" fill="#bd1b27" fill-opacity="0.22" font-family="'Segoe UI', Arial, sans-serif" font-size="184" font-weight="900" letter-spacing="-10">PORTFOLIO</text>
+
+  <!-- Rotating Right Editorial Orb -->
+  <circle cx="1028" cy="252" r="115" fill="url(#orbGlow)"/>
+  <g transform="translate(1028 252)">
+    <text x="0" y="40" text-anchor="middle" fill="#ee4351" fill-opacity="0.45" font-family="'Segoe UI', Arial, sans-serif" font-size="122" font-weight="700">✳
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="30s" repeatCount="indefinite"/>
+    </text>
+  </g>
+  <text x="1148" y="252" text-anchor="middle" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="600" letter-spacing="2.2" transform="rotate(90 1148 252)">STRATEGY MEETS CREATIVITY — 2026</text>
+
+  <!-- Hero Content -->
+  <text x="48" y="128" fill="#eeeeee" font-family="Georgia, 'Times New Roman', serif" font-size="27" font-style="italic">Hello, I'm</text>
+
+  <text x="44" y="214" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-4.5">SAQLAIN</text>
+  <text x="44" y="294" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="86" font-weight="900" letter-spacing="-4.5">FAROUK<tspan fill="#dc2532">.</tspan></text>
+
+  <!-- Animated Role Switcher -->
+  <rect x="48" y="324" width="30" height="2.5" fill="#dc2532"/>
+  <text x="90" y="330" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2.2">
+    SOCIAL MEDIA MANAGER
+    <animate attributeName="opacity" values="1;1;0;0;0;0;0;0;0;0;0;0" dur="10s" repeatCount="indefinite"/>
+  </text>
+  <text x="90" y="330" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2.2" opacity="0">
+    DIGITAL MARKETING SPECIALIST
+    <animate attributeName="opacity" values="0;0;0;1;1;0;0;0;0;0;0;0" dur="10s" repeatCount="indefinite"/>
+  </text>
+  <text x="90" y="330" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2.2" opacity="0">
+    CONTENT STRATEGIST &amp; CREATOR
+    <animate attributeName="opacity" values="0;0;0;0;0;0;1;1;0;0;0;0" dur="10s" repeatCount="indefinite"/>
+  </text>
+  <text x="90" y="330" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="800" letter-spacing="2.2" opacity="0">
+    GRAPHIC DESIGNER &amp; SEO SPECIALIST
+    <animate attributeName="opacity" values="0;0;0;0;0;0;0;0;0;1;1;0" dur="10s" repeatCount="indefinite"/>
+  </text>
+
+  <!-- Primary Tagline -->
+  <text x="48" y="368" fill="#c8c2c2" font-family="'Segoe UI', Arial, sans-serif" font-size="15.5">
+    I don't just manage social media. <tspan fill="#ffffff" font-weight="700">I build brands that grow.</tspan> Creative ideas, sharp strategy &amp; content that connects.
+  </text>
+
+  <!-- Editorial Action Strip -->
+  <rect x="48" y="396" width="212" height="36" fill="#dc2532"/>
+  <text x="154" y="418" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="800" letter-spacing="1.2">EXPLORE PORTFOLIO ↗</text>
+
+  <rect x="274" y="396" width="210" height="36" fill="#0d0d0d" stroke="#65565a" stroke-width="1"/>
+  <text x="379" y="418" text-anchor="middle" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">FIVERR: @SAQLAINFAROUK01 ↗</text>
+
+  <rect x="498" y="396" width="196" height="36" fill="#0d0d0d" stroke="#65565a" stroke-width="1"/>
+  <text x="596" y="418" text-anchor="middle" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">LET'S WORK TOGETHER ↗</text>
+</svg>

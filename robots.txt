@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://saqlainkhan364-star.github.io/saqlainkhan364-star/sitemap.xml

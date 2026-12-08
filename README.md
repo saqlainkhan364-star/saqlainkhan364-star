@@ -1,117 +1,62 @@
-<div align="center">
+<p align="center">
+  <a href="https://saqlainkhan364-star.github.io/saqlainkhan364-star/">
+    <img src="./assets/banners/hero-banner.svg" alt="Saqlain Farouk, Digital Marketing and Creative Growth Strategist" width="100%" />
+  </a>
+</p>
 
-<a href="https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app">
-  <img src="./assets/banners/hero-banner.svg" alt="Saqlain Farouk — Digital Marketing, Creative Strategy &amp; Brand Growth" width="100%" />
-</a>
+### ⚡ Digital Marketing & Growth Architecture
 
-<br/><br/>
+Independent **Social Media Manager**, **Digital Marketing Specialist (On-Page & Off-Page SEO)**, and **Brand Identity Designer** with **5+ years of experience** helping brands across India, the UK, Europe, and the US build engaged audiences and measurable organic growth.
 
-<img src="./assets/banners/stats-bar.svg" alt="5+ Years Experience, 7K+ Followers on Featured Account, 2.5M+ Featured Account Reach, 7 Featured Brand Projects" width="100%" />
-
-</div>
-
-<br/>
-
-<div align="center">
-  <strong><a href="https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app">EXPLORE PORTFOLIO ↗</a></strong>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://www.fiverr.com/saqlainfarouk01">FIVERR SHOP ↗</a></strong>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://github.com/saqlainkhan364-star/orion-digital">ORION.DIGITAL ↗</a></strong>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="https://wa.me/918079005047">WHATSAPP ↗</a></strong>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <strong><a href="mailto:saqlainkhan364@gmail.com">EMAIL ↗</a></strong>
-</div>
+- **Organic Social Media Growth (2.18M+ 30-Day Views):** Scaled `@datawithdeepankar` from `60` to `7,048` followers (`+1,533` 30-day net followers, reported 16 Nov 2026) and grew `@workingment_` to `18,501` followers (`388,716` 30-day views, `+14.7%` change) via high-retention Reels hooks, carousels, and profile SEO.
+- **Technical & Off-Page SEO (DA 50–90+ Backlinks):** Full on-page audits, meta tag hierarchy, H1–H6 optimization, XML sitemaps, schema markup, and 100% white-hat manual dofollow backlinks.
+- **Brand Identity & High-Converting Creatives:** Minimalist vector logos, restaurant food posters & menus, and cohesive visual systems built for conversion and brand recall.
 
 ---
 
-### `01 / THE PERSON BEHIND THE WORK`
+### 🔬 Selected Brand & Growth Highlights
 
-> **CREATIVE THINKING. *STRATEGIC* EXECUTION. MEASURABLE GROWTH.**
-
-I'm **Saqlain Farouk** (`SF✳`) — a Social Media Manager, Digital Marketing Specialist, Creative Strategist, Content Creator, Graphic Designer, and SEO Specialist with **5+ years of professional experience** helping brands build engaged audiences and measurable organic growth.
-
-Based in **Jaipur, Rajasthan, India · Working Worldwide** — collaborating with businesses across the UK, Europe, the USA, Australia, Canada, and India. I believe the best content doesn't just look good — it serves a purpose, starts conversations, and helps a business move forward.
-
----
-
-### `02 / EXPERTISE — ONE CREATIVE PARTNER. MULTIPLE WAYS TO GROW.`
-
-<div align="center">
-  <img src="./assets/banners/expertise-cards.svg" alt="8 Core Expertise Areas: Social Media Management, Content Strategy, Reels, Graphic Design, SEO, Advertising, Website Design, Creative Direction" width="100%" />
-</div>
-
-<br/>
-
-**Fiverr Shop (`@saqlainfarouk01`)** — Pro Skill Badges: `Search Engine Optimization (SEO)` · `Logo Design` · `On-Page SEO`
-
-| # | Service | Scope | Rate | Link |
-| :-: | :--- | :--- | :---: | :---: |
-| **01** | **High DA Dofollow SEO Backlinks** | 25 manual white-hat links (DA 50–90+) & live report | `$10` | [Order on Fiverr ↗](https://www.fiverr.com/s/K3wZYQY) |
-| **02** | **Restaurant Food Posters & Menus** | 20 custom promotional posters & menu creatives | `$10` | [Order on Fiverr ↗](https://www.fiverr.com/s/Q2r3VD6) |
-| **03** | **Complete On-Page & Off-Page SEO** | Meta tags, H1–H6, alt tags, sitemap, schema & speed audit | `$20` | [Order on Fiverr ↗](https://www.fiverr.com/s/9dGZ4YD) |
-| **04** | **Social Media Manager & Growth** | End-to-end Instagram management, reels & scheduling | `$50–$120` | [Order on Fiverr ↗](https://fiverr.com/saqlainfarouk01/be-your-professional-social-media-manager-and-organic-growth-specialist) |
+- **[Data With Deepankar (`@datawithdeepankar`)](https://www.instagram.com/datawithdeepankar/):** End-to-end Instagram management & organic growth — scaled from `60` to `7,048` followers with `2,181,231` 30-day views (reported 16 Nov 2026).
+- **[Workingment (`@workingment_`)](https://www.instagram.com/workingment_/):** Digital presence & content strategy — `18,501` followers and `388,716` 30-day views (`+14.7%` view change, reported 16 Nov 2026).
+- **[Beetle Dynamics (`@beetledynamics`)](https://www.instagram.com/beetledynamics/) & [BoonToon (`@itsboontoon`)](https://www.instagram.com/itsboontoon/):** Branded social media visuals, promotional graphics, and creative content systems.
+- **[The Tutorment (`@thetutorment._`)](https://www.instagram.com/thetutorment._/) & [Shots By Saqlain (`@shotsbysaqlain`)](https://www.instagram.com/shotsbysaqlain/):** UK career guidance creative content and aesthetic visual storytelling.
+- **[Interactive Portfolio & Case Studies (`saqlainkhan364-star.github.io`)](https://saqlainkhan364-star.github.io/saqlainkhan364-star/):** Complete editorial portfolio with growth dashboards and project breakdowns ([Netlify Mirror](https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app)).
 
 ---
 
-### `03 / GROWTH DASHBOARD — REAL WORK. REPORTED RESULTS.`
+### 🛠️ Skills, Tooling & Certifications
 
-<div align="center">
-  <img src="./assets/banners/growth-dashboard.svg" alt="Reported Portfolio Results as of 16 November 2026 for @datawithdeepankar and @workingment_" width="100%" />
-</div>
+**Social Media & Content**
+![Instagram Growth](https://img.shields.io/badge/Instagram_Growth-E4405F?style=flat-square&logo=instagram&logoColor=white)
+![Reels & Short-Form](https://img.shields.io/badge/Reels_%26_Short--Form-121212?style=flat-square&logo=youtube&logoColor=dc2532)
+![Content Strategy](https://img.shields.io/badge/Content_Strategy-121212?style=flat-square)
+![Community Management](https://img.shields.io/badge/Community_Management-121212?style=flat-square)
+![Creative Direction](https://img.shields.io/badge/Creative_Direction-dc2532?style=flat-square)
 
-> *All figures above are reported portfolio results as of **16 November 2026**. Views, reach, and followers are presented distinctly without extrapolating intermediate historical curves.*
+**Design & Video**
+![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
+![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
+![Adobe Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
+![Brand Identity](https://img.shields.io/badge/Brand_Identity_%26_Logos-121212?style=flat-square)
+![Video Editing](https://img.shields.io/badge/Short--Form_Video_Editing-121212?style=flat-square)
 
----
+**SEO, Advertising & Analytics**
+![On-Page SEO](https://img.shields.io/badge/On--Page_SEO-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
+![High-DA Backlinks](https://img.shields.io/badge/High--DA_Backlinks-dc2532?style=flat-square)
+![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
+![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=flat-square&logo=meta&logoColor=white)
+![Analytics](https://img.shields.io/badge/Insights_%26_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
 
-### `04 / SELECTED PROJECTS`
-
-| # | Brand / Project | Category | Summary | Verified Link |
-| :-: | :--- | :--- | :--- | :---: |
-| **01** | **Data With Deepankar** | Social Media Management · Organic Growth | Scaled from `60` to `7,048` followers with `2,181,231` 30-day views (`+1,533` net followers) | [@datawithdeepankar ↗](https://www.instagram.com/datawithdeepankar/) |
-| **02** | **Workingment** | Digital Presence · Social Media Growth | `18,501` followers and `388,716` 30-day views (`+14.7%` view change) | [@workingment_ ↗](https://www.instagram.com/workingment_/) |
-| **03** | **Beetle Dynamics** | Graphic Design · Creative Content | Branded social media posts, promotional graphics & agency visuals | [@beetledynamics ↗](https://www.instagram.com/beetledynamics/) |
-| **04** | **BoonToon** | Visual Content · Graphic Design | Cohesive social media visual assets & brand presentation | [@itsboontoon ↗](https://www.instagram.com/itsboontoon/) |
-| **05** | **The Tutorment** | Career Guidance · Creative Content | UK jobs, sponsorship & career guidance visual content | [@thetutorment._ ↗](https://www.instagram.com/thetutorment._/) |
-| **06** | **Shots By Saqlain** | Photography · Visual Storytelling | Photography, framing & aesthetic visual storytelling | [@shotsbysaqlain ↗](https://www.instagram.com/shotsbysaqlain/) |
-| **07** | **ORION.DIGITAL** | Digital Marketing · Creative Services | Digital marketing, brand positioning & creative growth hub | [orion-digital ↗](https://github.com/saqlainkhan364-star/orion-digital) |
-
----
-
-### `05 / CREATIVE PROCESS — FROM FIRST IDEA TO REAL IMPACT.`
-
-<div align="center">
-  <img src="./assets/banners/process-banner.svg" alt="5-Stage Creative Process: Discover, Strategize, Create, Optimize, Grow" width="100%" />
-</div>
+**Verified Certifications & Fiverr Pro Badges**
+- ✅ **Meta Certified Digital Marketing Associate** — Meta (2022)
+- ✅ **Fiverr Pro Skill Badges:** `Search Engine Optimization (SEO)` · `Logo Design` · `On-Page SEO`
 
 ---
 
-### `06 / SKILLS & TOOLS`
+### 📬 Connect & Work With Me
 
-| Discipline | Focus Areas & Confirmed Tools |
-| :--- | :--- |
-| **Social Media & Content** | End-to-End Account Management · Content Calendars · Reels Scripting & Hooks · Community Growth |
-| **SEO & Discoverability** | On-Page SEO · Off-Page High-DA Backlinks · Social Profile SEO · Technical Audits & Schema |
-| **Design & Video** | Canva · Adobe Creative Tools · Brand Identity & Vector Logos · Carousel & Poster Design · Short-Form Video Editing |
-| **Advertising & Analytics** | Google Ads · Meta Ads · Audience Research · Performance & Insights Reporting |
-
----
-
-### `07 / CONTACT`
-
-<div align="center">
-  <img src="./assets/banners/contact-footer.svg" alt="Your Brand Deserves More — Contact Saqlain Farouk" width="100%" />
-</div>
-
-<br/>
-
-| Channel | Handle / Direct Link |
-| :--- | :--- |
-| **Personal Portfolio** | [6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app ↗](https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app) |
-| **Fiverr** | [fiverr.com/saqlainfarouk01 ↗](https://www.fiverr.com/saqlainfarouk01) |
-| **ORION.DIGITAL** | [github.com/saqlainkhan364-star/orion-digital ↗](https://github.com/saqlainkhan364-star/orion-digital) |
-| **Instagram** | [@shotsbysaqlain ↗](https://www.instagram.com/shotsbysaqlain/) · [@iamsaqlainfarouk ↗](https://www.instagram.com/iamsaqlainfarouk/) |
-| **WhatsApp** | [+91 8079005047 ↗](https://wa.me/918079005047) |
-| **Email** | [saqlainkhan364@gmail.com ↗](mailto:saqlainkhan364@gmail.com) |
-| **LinkedIn** | *Configure your verified LinkedIn URL in `js/config.js` when ready* |
+- 🌐 **Interactive Portfolio:** [saqlainkhan364-star.github.io/saqlainkhan364-star](https://saqlainkhan364-star.github.io/saqlainkhan364-star/) ([Netlify](https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app))
+- ⚡ **Fiverr (`@saqlainfarouk01`):** [fiverr.com/saqlainfarouk01](https://www.fiverr.com/saqlainfarouk01) — [25 High-DA Backlinks ($10)](https://www.fiverr.com/s/K3wZYQY) · [20 Food Posters ($10)](https://www.fiverr.com/s/Q2r3VD6) · [On-Page SEO ($20)](https://www.fiverr.com/s/9dGZ4YD) · [Social Media Management](https://fiverr.com/saqlainfarouk01/be-your-professional-social-media-manager-and-organic-growth-specialist)
+- 📸 **Instagram:** [@shotsbysaqlain](https://www.instagram.com/shotsbysaqlain/) · [@iamsaqlainfarouk](https://www.instagram.com/iamsaqlainfarouk/)
+- 💬 **WhatsApp:** [+91 8079005047](https://wa.me/918079005047)
+- 📧 **Email:** [saqlainkhan364@gmail.com](mailto:saqlainkhan364@gmail.com)

@@ -12,9 +12,6 @@
 <a href="https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app">
   <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-NETLIFY-121212?style=for-the-badge&logo=netlify&logoColor=dc2532" alt="Portfolio" />
 </a>
-<a href="https://www.upwork.com/freelancers/~0178981315d5f04906">
-  <img src="https://img.shields.io/badge/HIRE_ON_UPWORK-30%2B_HRS%2FWK-121212?style=for-the-badge&logo=upwork&logoColor=dc2532" alt="Upwork" />
-</a>
 <a href="https://wa.me/918079005047">
   <img src="https://img.shields.io/badge/WHATSAPP-%2B91_8079005047-121212?style=for-the-badge&logo=whatsapp&logoColor=dc2532" alt="WhatsApp" />
 </a>
@@ -94,7 +91,6 @@ Verified **Pro Skill Badges** on Fiverr: `Search Engine Optimization (SEO)` · `
 | :--- | :--- |
 | **Portfolio Website** | [6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app ↗](https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app) |
 | **Fiverr Shop** | [fiverr.com/saqlainfarouk01 ↗](https://www.fiverr.com/saqlainfarouk01) |
-| **Upwork** | [upwork.com/freelancers/~0178981315d5f04906 ↗](https://www.upwork.com/freelancers/~0178981315d5f04906) |
 | **Instagram** | [@shotsbysaqlain ↗](https://www.instagram.com/shotsbysaqlain/) · [@iamsaqlainfarouk ↗](https://www.instagram.com/iamsaqlainfarouk/) |
 | **WhatsApp / Email** | [+91 8079005047 ↗](https://wa.me/918079005047) · `saqlainkhan364@gmail.com` |
 

@@ -24,35 +24,6 @@ Independent **Social Media Manager**, **Digital Marketing Specialist (On-Page & 
 
 ---
 
-### 🛠️ Skills, Tooling & Certifications
-
-**Social Media & Content**
-![Instagram Growth](https://img.shields.io/badge/Instagram_Growth-E4405F?style=flat-square&logo=instagram&logoColor=white)
-![Reels & Short-Form](https://img.shields.io/badge/Reels_%26_Short--Form-121212?style=flat-square&logo=youtube&logoColor=dc2532)
-![Content Strategy](https://img.shields.io/badge/Content_Strategy-121212?style=flat-square)
-![Community Management](https://img.shields.io/badge/Community_Management-121212?style=flat-square)
-![Creative Direction](https://img.shields.io/badge/Creative_Direction-dc2532?style=flat-square)
-
-**Design & Video**
-![Canva](https://img.shields.io/badge/Canva-00C4CC?style=flat-square&logo=canva&logoColor=white)
-![Adobe Photoshop](https://img.shields.io/badge/Adobe_Photoshop-31A8FF?style=flat-square&logo=adobephotoshop&logoColor=white)
-![Adobe Illustrator](https://img.shields.io/badge/Adobe_Illustrator-FF9A00?style=flat-square&logo=adobeillustrator&logoColor=white)
-![Brand Identity](https://img.shields.io/badge/Brand_Identity_%26_Logos-121212?style=flat-square)
-![Video Editing](https://img.shields.io/badge/Short--Form_Video_Editing-121212?style=flat-square)
-
-**SEO, Advertising & Analytics**
-![On-Page SEO](https://img.shields.io/badge/On--Page_SEO-458CF5?style=flat-square&logo=googlesearchconsole&logoColor=white)
-![High-DA Backlinks](https://img.shields.io/badge/High--DA_Backlinks-dc2532?style=flat-square)
-![Google Ads](https://img.shields.io/badge/Google_Ads-4285F4?style=flat-square&logo=googleads&logoColor=white)
-![Meta Ads](https://img.shields.io/badge/Meta_Ads-0467DF?style=flat-square&logo=meta&logoColor=white)
-![Analytics](https://img.shields.io/badge/Insights_%26_Analytics-E37400?style=flat-square&logo=googleanalytics&logoColor=white)
-
-**Verified Certifications & Fiverr Pro Badges**
-- ✅ **Meta Certified Digital Marketing Associate** — Meta (2022)
-- ✅ **Fiverr Pro Skill Badges:** `Search Engine Optimization (SEO)` · `Logo Design` · `On-Page SEO`
-
----
-
 ### 📬 Connect & Work With Me
 
 - 🌐 **Interactive Portfolio:** [saqlainkhan364-star.github.io/saqlainkhan364-star](https://saqlainkhan364-star.github.io/saqlainkhan364-star/) ([Netlify](https://6b0168e4dff77091e4bf5dbc--calm-nasturtium-4f4d80.netlify.app))

@@ -6,7 +6,7 @@
  */
 window.PORTFOLIO_CONFIG = {
   owner: 'Saqlain Farouk',
-  brandMark: 'SF✳',
+  brandMark: 'SF',
   location: 'Jaipur, Rajasthan, India · Working Worldwide',
   whatsappNumber: '918079005047',
   email: 'saqlainkhan364@gmail.com',

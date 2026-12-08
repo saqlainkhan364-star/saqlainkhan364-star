@@ -34,7 +34,7 @@ Once deployed, your interactive portfolio will be available at:
 Open `https://github.com/settings/profile` and set:
 - **Name:** `Saqlain Farouk`
 - **Bio:** `Digital Marketing Specialist, SEO & Backlinks Expert, Brand Designer | 5+ Yrs | 2.5M+ Reach | Fiverr: @saqlainfarouk01`
-- **Company:** `SF✳ Digital Marketing & Creative Studio`
+- **Company:** `SF Digital Marketing & Creative Studio`
 - **Location:** `Jaipur, Rajasthan, India`
 - **Website:** `https://saqlainkhan364-star.github.io/saqlainkhan364-star/` (or your Netlify URL)
 

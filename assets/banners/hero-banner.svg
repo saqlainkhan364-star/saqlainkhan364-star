@@ -46,10 +46,9 @@
   <!-- Footer Line -->
   <text x="44" y="298" fill="#9a9191" font-family="'Segoe UI', Arial, sans-serif" font-size="13" font-weight="500">Jaipur, India (IST / UTC+5:30)  •  fiverr.com/saqlainfarouk01  •  Meta Certified Associate</text>
 
-  <!-- Right Side Editorial Crest (SF✳) -->
+  <!-- Right Side Editorial Crest (SF) -->
   <circle cx="1015" cy="170" r="102" fill="#0d090a" stroke="#3e181d" stroke-width="1.5"/>
   <circle cx="1015" cy="170" r="88" fill="none" stroke="#dc2532" stroke-opacity="0.35" stroke-width="1" stroke-dasharray="4 6"/>
-  <text x="998" y="192" text-anchor="middle" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="68" font-weight="900" letter-spacing="-4">SF</text>
-  <text x="1058" y="156" text-anchor="middle" fill="#dc2532" font-family="'Segoe UI', Arial, sans-serif" font-size="40" font-weight="800">✳</text>
+  <text x="1015" y="192" text-anchor="middle" fill="#f5f2ef" font-family="'Segoe UI', Arial, sans-serif" font-size="72" font-weight="900" letter-spacing="-4">SF<tspan fill="#dc2532">.</tspan></text>
   <text x="1015" y="232" text-anchor="middle" fill="#a39b9b" font-family="'Segoe UI', Arial, sans-serif" font-size="9.5" font-weight="700" letter-spacing="2">BRAND &amp; GROWTH</text>
 </svg>
